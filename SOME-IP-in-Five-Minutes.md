@@ -12,7 +12,7 @@ For **intra-ECU** communication, using an IPC mechanism is recommended. The SOME
 
 Here is an example network topology showing ECUs and PCs using different operating systems. The devices could be connected via switched Ethernet.
 
-![Network Topology for SOME/IP](./network_topology.svg)
+![network_topology](https://github.com/chrizog/someipy/assets/35874253/acd4170c-0925-46e5-89c3-e14e2a43f881)
 
 ## Services
 
