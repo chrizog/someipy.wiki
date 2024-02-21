@@ -22,6 +22,8 @@ In SOME/IP, everything is based on **Services**. A service is a functionality of
 
 For example, one ECU could offer a "Calculator service" via SOME/IP. Clients could call the Calculator Service remotely and pass an operation code (add/subtract/multiply/divide) as well as two operands. The server will calculate the result and send back a response to the calling client. This type of service is called a **Method** in SOME/IP. It describes a **request-response communication**.
 
+![someip_method_sequence](https://github.com/chrizog/someipy/assets/35874253/623fb281-e129-4894-a18e-b77f6a06903a)
+
 ### Notification Events 
 
 Another type of service are **Notification Events**. If one ECU has a button connected and wants to notify other ECUs every time the button is pressed, it can offer a SOME/IP service containing an Event. Other ECUs can subscribe to this service and will receive a notification in case the button is pressed. Notification Events in SOME/IP describe a **publish/subscribe communication**.
